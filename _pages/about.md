@@ -9,7 +9,7 @@ profile:
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>Coriolis Building, 4th floor, B402</p>
+    <p>Coriolis Building, B402</p>
     <p>École des Ponts ParisTech</p>
     <p>6-8, Av Blaise Pascal</p>
     <p>77455 Marne-la-Vallée, France</p>

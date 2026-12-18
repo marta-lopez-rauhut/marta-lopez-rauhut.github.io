@@ -103,10 +103,17 @@
   ],
   "publications": [
     {
+      "name": "Environmental Impact of Hardware Usage and Replacement Practices in Local AI Training",
+      "publisher": "Under review",
+      "releaseDate": "Nov 2026",
+      "url": "https://arxiv.org/abs/2611.36719",
+      "summary": ""
+    },
+    {
       "name": "Environmental Footprint of GenAI Research: Insights from the Moshi Foundation Model",
-      "publisher": "arXiv",
-      "releaseDate": "Apr 2026",
-      "url": "https://arxiv.org/abs/2604.11154",
+      "publisher": "Transactions on Machine Learning Research",
+      "releaseDate": "Aug 2026",
+      "url": "https://openreview.net/forum?id=uurX0xsr8G",
       "summary": ""
     },
     {
@@ -124,7 +131,7 @@
       "summary": ""
     },
     {
-      "name": "Intelligent energy pairing scheduler (InEPS) for heterogeneous HPC clusters",
+      "name": "Intelligent Energy Pairing Scheduler (InEPS) for Heterogeneous HPC Clusters",
       "publisher": "The Journal of Supercomputing",
       "releaseDate": "Jan 2025",
       "url": "https://link.springer.com/article/10.1007/s11227-024-06907-y",
